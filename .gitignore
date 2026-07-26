@@ -1,0 +1,27 @@
+# Keil 编译生成的中间文件
+Objects/
+Listings/
+*.o
+*.d
+*.axf
+*.hex
+*.bin
+*.map
+*.crf
+*.lnp
+*.sct
+*.dep
+
+# Keil 工程临时配置文件
+*.uvguix.*
+*.uvoptx
+*.log
+JLinkLog/
+
+# CubeMX 备份文件
+*.ioc.bak
+*.stlist
+
+# 系统临时文件
+Thumbs.db
+*.tmp
